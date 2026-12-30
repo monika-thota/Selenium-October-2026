@@ -1,6 +1,0 @@
-pages\Checkoutpage.class
-pages\Logoutpage.class
-tests\BaseTest.class
-tests\EndtoEndTest.class
-pages\Loginpage.class
-pages\ProductandCartpage.class
